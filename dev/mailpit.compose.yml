@@ -1,0 +1,21 @@
+services:
+  mailpit:
+    image: axllent/mailpit:v1.27.4
+    environment:
+      MP_DATABASE: /data/mailpit.db
+    ports:
+      - "127.0.0.1:8025:8025"
+    volumes:
+      - mailpit_data:/data
+    networks:
+      wp_env:
+        aliases:
+          - wran-mailpit
+
+networks:
+  wp_env:
+    external: true
+    name: "${WRAN_WP_ENV_NETWORK}"
+
+volumes:
+  mailpit_data:

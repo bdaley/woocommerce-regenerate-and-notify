@@ -1,6 +1,12 @@
 {
   "$schema": "https://schemas.wp.org/trunk/wp-env.json",
   "testsEnvironment": false,
+  "config": {
+    "WRAN_LOCAL_DEV": true
+  },
+  "mappings": {
+    "wp-content/mu-plugins/wran-local-mail.php": "./dev/wran-local-mail.php"
+  },
   "plugins": [
     "https://downloads.wordpress.org/plugin/woocommerce.latest-stable.zip",
     "."

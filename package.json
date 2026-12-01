@@ -4,6 +4,9 @@
   "scripts": {
     "preenv:start": "composer install",
     "env:start": "wp-env start",
+    "postenv:start": "node dev/mailpit.js start",
+    "env:stop": "node dev/mailpit.js stop && wp-env stop",
+    "env:seed": "wp-env run cli wp eval 'if ( ! function_exists( \"woo_regenerate_and_notify\" ) ) WP_CLI::error( \"Activate WooCommerce Regenerate & Notify before seeding.\" ); require dirname( ( new ReflectionFunction( \"woo_regenerate_and_notify\" ) )->getFileName() ) . \"/dev/seed.php\";'",
     "wp-env": "wp-env"
   },
   "devDependencies": {

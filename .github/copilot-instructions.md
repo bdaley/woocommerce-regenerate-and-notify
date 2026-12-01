@@ -13,7 +13,7 @@ The plugin also uses `plugin-update-checker` to check for releases from this Git
 
 ## Setup and validation
 
-For local development, run `npm ci` and then `npm run env:start` with Docker and Composer available. The start script runs `composer install` before wp-env activates the mounted checkout and WooCommerce. The site is at `http://localhost:8888`; use `npm run wp-env -- stop` to stop it without deleting data. See `README.md` for prerequisites, credentials, update, and other commands.
+For local development, run `npm ci` and then `npm run env:start` with Docker and Composer available. The start script runs `composer install` before wp-env activates the mounted checkout and WooCommerce, then starts Mailpit. The site is at `http://localhost:8888` and the local inbox is at `http://localhost:8025`; use `npm run env:stop` to stop both without deleting data. Run `npm run env:seed` to create or locate the non-destructive downloadable order fixtures. See `README.md` for prerequisites, credentials, mail safety boundaries, and manual testing.
 
 Install PHP dependencies with:
 
