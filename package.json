@@ -1,0 +1,12 @@
+{
+  "name": "woocommerce-regenerate-and-notify",
+  "private": true,
+  "scripts": {
+    "preenv:start": "composer install",
+    "env:start": "wp-env start",
+    "wp-env": "wp-env"
+  },
+  "devDependencies": {
+    "@wordpress/env": "^12.2.0"
+  }
+}
